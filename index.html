@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>VIREX · AI</title>
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="phone-frame">
+    <!-- Floating orbs background (CSS animated) -->
+    <div class="orb-canvas">
+      <div class="orb"></div>
+      <div class="orb"></div>
+      <div class="orb"></div>
+      <div class="orb"></div>
+    </div>
+
+    <div class="content">
+      <!-- Header -->
+      <div class="header">
+        <div class="ai-brand">
+          <i class="fas fa-brain"></i>
+          <h1>Virex</h1>
+        </div>
+        <div class="header-actions">
+          <i class="fas fa-user-circle" id="accountIcon" title="Account"></i>
+          <i class="fas fa-history" id="recentIcon" title="Recent chats"></i>
+          <i class="fas fa-microchip" title="Memory"></i>
+        </div>
+      </div>
+
+      <!-- Status badges -->
+      <div class="status-badge">
+        <span><i class="fas fa-database"></i> memory 87%</span>
+        <span><i class="fas fa-user"></i> LeoSkyler</span>
+      </div>
+
+      <!-- Chat messages container -->
+      <div class="chat-area" id="chatArea">
+        <div class="message bot">
+          <i class="fas fa-robot" style="margin-right: 6px;"></i> Hello, I'm Virex. How can I assist you today?
+          <div class="msg-time">now</div>
+        </div>
+      </div>
+
+      <!-- Feature pills -->
+      <div class="feature-row">
+        <div class="feature-pill" id="genImgBtn"><i class="fas fa-image"></i> Generate</div>
+        <div class="feature-pill" id="editImgBtn"><i class="fas fa-pen-fancy"></i> Edit</div>
+        <div class="feature-pill" id="speakBtn"><i class="fas fa-volume-up"></i> Speak</div>
+        <div class="feature-pill" id="clearChatBtn"><i class="fas fa-undo-alt"></i> Clear</div>
+      </div>
+
+      <!-- Input area -->
+      <div class="input-area">
+        <input type="text" id="userInput" placeholder="Ask Virex..." autocomplete="off">
+        <div class="input-actions">
+          <div class="file-upload-wrapper">
+            <i class="fas fa-paperclip"></i>
+            <input type="file" id="fileUpload" accept="image/*,.txt,.pdf,.docx">
+          </div>
+          <button id="sendBtn" class="send-btn"><i class="fas fa-paper-plane"></i></button>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <div class="footer">
+        <span>Powered by ♣︎leoskyler♣︎</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- External JavaScript -->
+  <script src="app.js"></script>
+</body>
+</html>
